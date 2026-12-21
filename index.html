@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width= device-width, initial-scale= 1.0">
+
+    <title> Peronal Portfolio </title>
+</head>
+
+<body>
+    <!-- HEADER SECTION -->
+     <header>
+        <h1> HARSHIHTA GONTLA</h1>
+
+        <hr> 
+
+        <p> Aspiring Data Scientist</p>
+     </header>
+
+
+     <!--NAVIGATION SECTION-->
+     <nav>
+        <a href="#about"> About </a> |
+        <a href="#education"> Education</a> |
+        <a href="#skills"> Skills</a> |
+        <a href="#projects"> Projects</a> |
+        <a href="#contact"> Contact</a> | 
+     </nav>
+
+     <hr> 
+
+
+     <main>
+
+        <!-- ABOUT ME SECTION -->
+
+        <section id="about">
+            <h2> <u>About Me </u> </h2>
+
+            <img src="images/profile.jpeg"
+                 alt="Profile"
+                 width="160"
+                 height="180" >
+
+            <p>
+                This is Harshitha Gontla. I am a B.Tech student interested in
+                software development, Data Science and technology.
+            </p>
+
+            <p>
+                Currently I am studying
+                <ul>
+                    <li> Python</li>
+                    <li> HTML </li>
+                    <li> CSS</li>
+                    <li> Javascript </li>
+                    <li> AI Fundamentals</li>
+                </ul>
+            </p>
+
+        </section>
+
+        <hr> 
+
+
+        <!-- Education Section-->
+
+        <section id="education">
+            <h2> <u>My Education: </u> </h2>
+
+            <table border="1">
+
+                <caption> Education Details </caption>
+
+                <thead>
+                    <tr>
+                        <th> Qualification </th>
+                        <th> Institution </th>
+                        <th> Year </th>
+                        <th> Marks </th> 
+                    </tr>
+                </thead>
+
+                <tr>
+                    <td> 10th Class </td>
+                    <td> Atkinson Senior Seconday School </td>
+                    <td> 2012-2022 </td>
+                    <td> 86% </td>
+                </tr>
+
+                <tr>
+                    <td> Intermediate </td>
+                    <td> Sri Chaitanya Junior College </td>
+                    <td> 2022-2024 </td>
+                    <td> 95% </td>
+                </tr>
+
+                <tr>
+                    <td> B.Tech </td>
+                    <td> Siddhartha Academy of Higher Education </td>
+                    <td> 2024-2028 </td>
+                    <td> 8.98 </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr> 
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+
+            <h2> <u> My Technical Skills: </u> </h2>
+
+            <ul>
+                <li> Python, C, Java </li>
+                <li> Data Structures </li>
+                <li> Web Development </li>
+                <li> Git and Github</li>
+                <li> SQL </li>
+            </ul>
+
+            <h3>My Learning Journey</h3>
+
+            <ol>
+                <li>Learn HTML, CSS</li>
+                <li>Learn JavaScript</li>
+                <li>Learn Python</li>
+                <li>Learn FastAPI</li>
+                <li>Learn React</li>
+                <li>Build Full-Stack Projects</li>
+                <li> Push into Github </li>
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+
+            <h2> <u> My Projects: </u> </h2>
+
+            <article>
+
+                <h3> 
+                    <ol>
+                        <li> Personal Portfolio </li>
+                    </ol>
+                </h3>
+                <p>
+                    A portfolio website showcasing my education, skills and projects.
+                </p>
+
+                <h3>
+                    <ol start="2">
+                        
+                        <li> Security Device Against Juice Jacking  </li>
+                    </ol>
+                </h3>
+                <p>
+                    Built a hardware device using ESP32, voltage sensors, Bluetooth Energy
+                    to detect and identify data transfer in the public USB ports in public areas.
+                </p>
+
+            </article>
+
+
+             <p>
+                    Visit my Github:
+                    <a href="https://github.com/Harshithag25"
+                       target=" _blank"
+                       rel="noopener noreferrer">
+                        Github Profile 
+                    </a>
+                </p>
+
+                <p>
+                    Linkedin Profile:
+                    <a href="https://www.linkedin.com/in/harshitha-gontla-646bbb359/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       Linkedin
+                    </a>
+                </p>
+
+        </section>
+
+        <hr> 
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h3> <u>Contact: </u></h3>
+
+            <form action="/contact" method="POST">
+
+                <label for="name"> Full Name: </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    minlenght="5"
+                    required
+                >
+
+                <br><br>
+
+                <label for ="email"> Email: </label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <br><br>
+
+                <label for="message"> Your Message: </label>
+                <br> 
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    cols="20"
+                    placeholder="Write your message"
+                    required
+                ></textarea>
+
+                <br><br> 
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+        <!--Footer Section-->
+        <footer>
+            <hr>
+
+            <p>
+                &copy; Harshitha Gontla.
+                <br>
+
+                All Rights Reserved.
+            </p>
+            
+        </footer>
+
+
+     </main>
+
+</body>
+</html>
