@@ -1,0 +1,111 @@
+/* Universal Selector */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body{
+    font-family:'Times New Roman', Times, serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+/* Header */
+header{
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 30px; 
+}
+
+header h1{
+    font-size: 32px; 
+}
+
+
+/* Navigation */
+nav{
+    background-color:lemonchiffon;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;  
+}
+
+
+/* Main content */
+main{
+    max-width: 1000px; 
+    margin: 30px auto ;
+    padding: 21px;  
+}
+
+
+/* Sections */
+section, article{
+    background-color: white;
+    padding: 25px; 
+    margin-bottom: 20px;
+    border-radius: 10px; 
+}
+
+
+/* Headings */
+h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+
+/* Paragraphs */
+p{
+    margin-bottom: 12px; 
+}
+
+
+/* Profile pic */
+img{
+    border-radius: 50%;
+    object-fit: cover; 
+}
+
+
+/* Lists */
+ul, ol {
+    margin-left: 25px;
+}
+
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: left;
+}
+
+
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
