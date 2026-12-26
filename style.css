@@ -52,6 +52,7 @@ nav{
     text-decoration: none;
     margin: 15px;
     font-weight: bold;  
+    z-index: 100; 
 }
 
 nav a{
@@ -60,18 +61,22 @@ nav a{
     font-weight: 600; 
     font-size: medium; 
     margin: 0 10px;
+    display: inline-block; 
+    padding: 8px 12px; 
     transition: color 0.3s ease;  
 }
 
 nav a:hover{
     color: #2563eb; 
+    text-decoration: underline; 
 }
 
 /* Main content */
 main{
     max-width: 1000px; 
     margin: 30px auto ;
-    padding: 21px;  
+    padding: 21px; 
+    width: 90%;  
 }
 
 
@@ -81,6 +86,7 @@ section, article{
     padding: 25px; 
     margin-bottom: 35px;
     border-radius: 10px; 
+    border: 1px solid #e2e8f0; 
     box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
@@ -122,6 +128,10 @@ header p, footer p{
 
 /* Profile pic */
 img{
+    display: block; 
+    width: 180px; 
+    height: 180px;
+    margin: 15px auto; 
     border-radius: 50%;
     object-fit: cover; 
 }
@@ -150,6 +160,7 @@ table {
     overflow: hidden; 
     border-radius: 10px; 
     margin-top: 20px; 
+    margin-bottom: 15px; 
 }
 
 
@@ -175,6 +186,7 @@ footer {
     color: white;
     text-align: center;
     padding: 22px;
+    margin-top: 30px; 
 }
 
 footer a {
@@ -184,4 +196,30 @@ footer a {
 
 footer a:hover {
     color: white;
+}
+
+
+/* Form Controls */
+input, textarea{
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+
+/* Button */
+button{
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #1d4ed8; 
 }
