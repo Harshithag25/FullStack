@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
+<head >
+
+    
 
     <meta charset="UTF-8">
 
@@ -9,12 +11,16 @@
           content="width= device-width, initial-scale= 1.0">
 
     <title> Peronal Portfolio </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <!-- HEADER SECTION -->
      <header>
-        <h1> HARSHIHTA GONTLA</h1>
+        <h1 style="color:chocolate; "> HARSHIHTA GONTLA</h1>
 
         <hr> 
 
@@ -196,7 +202,7 @@
 
         <!-- CONTACT SECTION -->
         <section id="contact">
-            <h3> <u>Contact: </u></h3>
+            <h3 style="color: #2563eb;"> <u>Contact: </u></h3>
 
             <form action="/contact" method="POST">
 
@@ -258,6 +264,53 @@
             </p>
             
         </footer>
+
+        <section id="projects">
+            <h2> My Projects </h2>
+
+            <div class="project-container">
+                <article class="project-card">
+
+                    <h3> Intelligent Feature Flag Management System and Rollout Platform </h3>
+                    <p>
+                        <ul>
+                            <li> Developed a Feature Flag Management System using FastAPI, React, and PostgreSQL to manage and evaluate features across different environments.</li>
+                            <li> Implemented User and Group Targeting, Percentage-based Rollouts, and Environment-Specific Overrides.</li>
+                            <li> Integrated Redis Caching, Audit Logging, and Analytics to track feature evaluations and configuration changes.</li>
+                        </ul>
+                    
+                    </p>
+                </article>
+
+
+                <article class="project-card"> 
+                    <h3> HealthMate AI — Multilingual Healthcare Assistant (Team Project) </h3>
+                    <p>
+                        <ul>
+                            <li> Developed a multilingual healthcare assistant supporting English, Telugu, and Hindi with voice-based symptom guidance. </li>
+                            <li> Integrated Google Gemini for AI-powered healthcare assistance and prescription scanning. </li>
+                            <li> Implemented medication reminders and nearby doctor discovery using FastAPI and Supabase.</li>
+                        </ul>
+                    </p>
+
+                </article>
+                
+
+
+                <article class="project-card">
+
+                    <h3> Data Analysis & Visualization with Python </h3>
+                    <p>
+
+                        <ul>
+                            <li> Performed statistical analysis on CSV datasets using Pandas to uncover trends and patterns. </li>
+                            <li> Built visualizations (bar charts, scatter plots, heatmaps) with Matplotlib/Seaborn to highlight correlations and insights. </li>
+                        </ul>
+                    </p>
+                </article>
+                
+            </div>
+        </section>
 
 
      </main>

@@ -223,3 +223,74 @@ button{
 button:hover{
     background-color: #1d4ed8; 
 }
+
+
+/* FLEXBOX, GRID AND RESPONSIVE DESIGN */
+
+/* Navigation using Flexbox */
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px; 
+}
+
+
+/* Project cards using CSS Grid */
+.project-container{
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* Individual project cards */
+.project-card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+}
+
+
+/* Hover effect */
+.project-card:hover{
+    transform: translateY(-5px); 
+}
+
+
+/* Responsive design - tablets */
+@media (max-width: 768px) {
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 8px;
+    }
+}
+
+
+/* Responsive design - mobile */
+@media (max-width: 480px) {
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 95%;
+        padding: 10px;
+    }
+
+    section,
+    article {
+        padding: 15px;
+    }
+}
